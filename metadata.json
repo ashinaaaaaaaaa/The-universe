@@ -1,0 +1,6 @@
+{
+  "name": "The Universe",
+  "description": "An immersive, interactive space education platform and Blogger template explorer, taking you on a journey from the Big Bang to the observable universe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
